@@ -7,7 +7,7 @@
 
 - 👨‍💻 All of my projects are available at [https://victorbrun.com/projects/](https://victorbrun.com/projects/)
 
-- 📝 I regularly write articles on [https://medium.com/@victor.w.brun](https://medium.com/@victor.w.brun)
+- 📝 I regularly write articles on [https://victorbrun.com/publications](https://victorbrun.com/publications/)
 
 - 💬 Ask me about **mathematical and statistical modelling**
 
